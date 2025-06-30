@@ -8,7 +8,7 @@ Já no Path, coloque as referências para a pasta bin de cada uma.
 Lembrando que para executar os comandos do Maven é necessário que esteja em uma pasta que tenha o pom.xml
 
 ## .m2/settings.xml
-Arquivos de confiugração para se colocar na pasta .m2
+Arquivos de configuração para se colocar na pasta .m2
 
 ## Launcher de Entidades 1.
 `{basedir}/aghu-entidades/`
